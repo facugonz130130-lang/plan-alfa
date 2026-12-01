@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Plan Alfa · Volviendo a la app</title>
+</head>
+<body style="font:16px system-ui,sans-serif;padding:24px">
+<p>Volviendo a Plan Alfa…</p>
+<script>
+// Página puente: TikTok solo acepta direcciones https, pero la app corre en tu PC.
+// Reenvía el código de TikTok a la app local, sin guardarlo ni mandarlo a ningún otro lado.
+// Cuando la app esté en un servidor con dominio, esta página deja de hacer falta.
+var destino = "http://localhost:3000/oauth/tiktok/callback";
+location.replace(destino + location.search);
+</script>
+</body>
+</html>
