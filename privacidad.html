@@ -11,83 +11,164 @@ body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-a
 main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
 h1{font-size:28px;margin:0 0 4px}
 h2{font-size:20px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:16px;margin:18px 0 4px}
 .meta{color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
+th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}
 a{color:inherit}
 </style>
 </head>
 <body>
 <main>
 <h1>Política de privacidad y términos de uso</h1>
-<p class="meta">Plan Alfa · Última actualización: 1 de diciembre de 2026</p>
+<p class="meta">Plan Alfa (interfaz «God's Eye») · Última actualización: 2 de diciembre de 2026</p>
 
-<h1 style="font-size:24px;margin-top:28px">Política de privacidad</h1>
+<p>Este documento explica qué datos trata la aplicación Plan Alfa, para qué, durante cuánto tiempo y qué derechos tenés. Al final están los términos de uso. Está escrito en lenguaje simple a propósito.</p>
+
+<h1 style="font-size:24px;margin-top:32px">Política de privacidad</h1>
 
 <h2>1. Quién es el responsable</h2>
-<p>Plan Alfa es una herramienta privada de uso personal operada por Facundo Vicente Gonzalez Techera, con domicilio en Uruguay. Contacto: facugonz130130@gmail.com. Sitio: https://facugonz130130-lang.github.io/plan-alfa/.</p>
+<p>Plan Alfa es una herramienta privada operada por <strong>Facundo Vicente González Techera</strong>, con domicilio en la República Oriental del Uruguay, quien es el responsable de la base de datos en los términos de la Ley N.º 18.331 de Protección de Datos Personales.</p>
+<p>Contacto para cualquier consulta sobre privacidad: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>. Sitio: <a href="https://facugonz130130-lang.github.io/plan-alfa/">facugonz130130-lang.github.io/plan-alfa</a>.</p>
 
 <h2>2. Qué hace la aplicación</h2>
-<p>Plan Alfa permite a su titular cargar un video, un título, una descripción y hashtags una sola vez, y publicarlos en cuentas de YouTube, Instagram, Facebook y TikTok que pertenecen o son administradas por el titular. La aplicación no está abierta al público general.</p>
+<p>Plan Alfa permite cargar videos propios con su título, descripción y hashtags, y publicarlos en cuentas de YouTube, Instagram, Facebook y TikTok que pertenecen al titular o que este administra legítimamente. También permite programar publicaciones, ver estadísticas de lo publicado (vistas, me gusta, comentarios y similares) y preparar videos (cortar silencios y agregar subtítulos) antes de publicarlos.</p>
+<p>La aplicación <strong>no está abierta al público</strong>. Solo pueden entrar el titular y las personas a las que él les da un usuario y una contraseña («usuarios autorizados»), quienes antes de usarla deben firmar un acuerdo de confidencialidad.</p>
 
 <h2>3. Qué datos tratamos</h2>
-<p>Solo los necesarios para publicar en las cuentas conectadas:</p>
+<h3>a) De las cuentas de redes sociales conectadas</h3>
 <ul>
-<li>Credenciales de acceso (tokens) que cada plataforma entrega cuando se autoriza la conexión. No almacenamos contraseñas.</li>
-<li>Identificadores y nombres públicos de las cuentas conectadas (por ejemplo, nombre del canal o del perfil).</li>
-<li>Los videos, títulos, descripciones y hashtags que el titular carga para publicar.</li>
-<li>Registros técnicos básicos (fecha de publicación, estado y errores).</li>
+<li><strong>Credenciales de acceso (tokens)</strong> que cada plataforma entrega cuando se autoriza la conexión. Se guardan cifrados. No guardamos las contraseñas de esas cuentas.</li>
+<li>Identificadores y nombres públicos de las cuentas (por ejemplo, el nombre del canal, de la página o del perfil).</li>
+<li>Los identificadores de cada publicación hecha desde la aplicación y sus <strong>estadísticas</strong> (vistas, me gusta, comentarios, compartidos o interacciones totales, según lo que entregue cada plataforma). No guardamos el texto de los comentarios ni datos de las personas que interactúan.</li>
+</ul>
+<h3>b) Del contenido</h3>
+<ul>
+<li>Los videos, títulos, descripciones, hashtags, firmas y fechas de programación que se cargan para publicar.</li>
+<li>Para la edición de videos: la transcripción del audio, que se hace <strong>en el mismo equipo</strong> con un programa de reconocimiento de voz (Whisper) sin enviar el audio a ningún servicio externo. La transcripción se usa solo para generar los subtítulos y se borra al terminar.</li>
+<li>Tipografías y estilos de subtítulos que se suban o guarden.</li>
+</ul>
+<h3>c) De los usuarios autorizados</h3>
+<ul>
+<li>Nombre, nombre de usuario, rol y fecha del último ingreso.</li>
+<li>La contraseña, guardada <strong>solo como un resumen cifrado</strong> (scrypt con sal propia): nadie, ni siquiera el titular, puede leerla.</li>
+<li>El <strong>acuerdo de confidencialidad firmado</strong> que cada usuario sube (escaneo o fotos), que puede contener su nombre, documento de identidad, domicilio y firma, junto con la fecha de envío y de aprobación o rechazo.</li>
+<li>Un <strong>registro de actividad</strong>: qué acciones se hicieron en la aplicación (por ejemplo, publicaciones, errores, conexiones, altas y bajas de usuarios), con fecha y, cuando corresponde, quién las hizo.</li>
+</ul>
+<h3>d) Datos técnicos</h3>
+<ul>
+<li>Una cookie de sesión necesaria para mantener la sesión iniciada (ver punto 9).</li>
+<li>Algunas preferencias de pantalla (por ejemplo, la última pestaña abierta) se guardan en el propio navegador de cada usuario y no se envían a nadie.</li>
 </ul>
 
 <h2>4. Para qué usamos los datos</h2>
-<p>Únicamente para publicar el contenido del titular en sus propias cuentas y mostrar el estado de cada publicación. No vendemos datos, no los usamos para publicidad ni los transferimos a terceros con otros fines.</p>
-
-<h2>5. Servicios de terceros</h2>
-<p>La aplicación se conecta a las interfaces oficiales (APIs) de Google/YouTube, Meta (Instagram y Facebook) y TikTok. Cada plataforma trata los datos según sus propias políticas.</p>
-<p>Esta aplicación utiliza los servicios de la API de YouTube. Al usarla, aceptás quedar sujeto a los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>. La política de privacidad de Google está disponible en <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
-<p>El uso y la transferencia de información recibida de las APIs de Google por parte de Plan Alfa cumplen con la Política de datos de usuario de los servicios de API de Google, incluidos los requisitos de uso limitado.</p>
-
-<h2>6. Almacenamiento y seguridad</h2>
-<p>Los tokens se guardan cifrados en un servidor con conexión segura (HTTPS). Los videos se conservan solo el tiempo necesario para completar la publicación y luego se eliminan. Aplicamos medidas razonables para proteger los datos, aunque ningún sistema es completamente infalible.</p>
-
-<h2>7. Cuánto tiempo conservamos los datos</h2>
-<p>Los tokens se conservan mientras la cuenta esté conectada. Los registros técnicos se conservan por un máximo de 12 meses.</p>
-
-<h2>8. Cómo revocar el acceso y eliminar tus datos</h2>
-<p>Podés desconectar una cuenta en cualquier momento desde la aplicación, o revocar el acceso directamente desde la plataforma:</p>
 <ul>
-<li>Google/YouTube: en la configuración de seguridad de tu cuenta de Google, sección de apps con acceso a tu cuenta.</li>
-<li>Instagram y Facebook: en la configuración de tu cuenta, sección de apps y sitios web.</li>
-<li>TikTok: en la configuración de tu cuenta, sección de seguridad y permisos de apps.</li>
+<li>Publicar el contenido del titular en sus propias cuentas y mostrar el estado de cada publicación.</li>
+<li>Mostrar las estadísticas de lo publicado.</li>
+<li>Controlar quién entra a la aplicación, proteger las cuentas conectadas y dejar constancia de las acciones realizadas.</li>
+<li>Gestionar los acuerdos de confidencialidad de los usuarios autorizados.</li>
 </ul>
-<p>Para pedir la eliminación de tus datos almacenados, escribinos a facugonz130130@gmail.com. Los eliminaremos en un plazo máximo de 30 días.</p>
+<p>No vendemos datos, no los usamos para publicidad, no armamos perfiles de personas y no los cedemos a terceros con otros fines.</p>
+<p>Los datos de las cuentas conectadas se tratan porque el titular de esas cuentas autoriza la conexión. Los datos de los usuarios autorizados se tratan para cumplir el vínculo que tienen con el titular y con su consentimiento, que dan al aceptar el acceso y firmar el acuerdo de confidencialidad.</p>
 
-<h2>9. Derechos según la ley uruguaya</h2>
-<p>De acuerdo con la Ley N.º 18.331 de Protección de Datos Personales, tenés derecho a acceder a tus datos, rectificarlos, actualizarlos y suprimirlos. Podés ejercerlos escribiendo a facugonz130130@gmail.com. También podés acudir a la Unidad Reguladora y de Control de Datos Personales (URCDP).</p>
+<h2>5. Quién puede ver los datos</h2>
+<ul>
+<li><strong>El titular</strong>, como responsable.</li>
+<li><strong>Los usuarios autorizados</strong> ven y usan las funciones de la aplicación (incluidas las cuentas conectadas y sus estadísticas), pero no ven tokens, contraseñas ni los acuerdos firmados de otras personas. Están obligados a guardar confidencialidad.</li>
+<li>Los acuerdos de confidencialidad firmados solo los ven el titular y la persona que los subió.</li>
+</ul>
 
-<h2>10. Menores de edad</h2>
-<p>La aplicación no está dirigida a menores de 18 años.</p>
+<h2>6. Servicios de terceros</h2>
+<p>La aplicación se conecta solo a las interfaces oficiales (APIs) de estas plataformas, que tratan los datos según sus propias políticas:</p>
+<ul>
+<li><strong>Google / YouTube</strong> (YouTube Data API). Esta aplicación utiliza los servicios de la API de YouTube. Al usarla, aceptás quedar sujeto a los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>. La política de privacidad de Google está disponible en <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+<li><strong>Meta</strong> (Instagram y Facebook): <a href="https://www.facebook.com/privacy/policy">política de privacidad de Meta</a>.</li>
+<li><strong>TikTok</strong>: <a href="https://www.tiktok.com/legal/privacy-policy">política de privacidad de TikTok</a>.</li>
+</ul>
+<p>El uso y la transferencia de información recibida de las APIs de Google por parte de Plan Alfa cumplen con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+<p>Las páginas públicas (esta política y la página de regreso de TikTok) se alojan en GitHub Pages, que no recibe datos de la aplicación. La primera vez que se usa la edición de videos, el programa de reconocimiento de voz descarga su modelo desde Hugging Face; en esa descarga no se envía ningún dato de la aplicación.</p>
+<p><strong>Transferencia internacional:</strong> como esas plataformas operan fuera de Uruguay, al publicar se envían a sus servidores (principalmente en Estados Unidos) el contenido y los datos necesarios para la publicación. Esto ocurre porque el titular de la cuenta lo pide al conectar su cuenta y publicar.</p>
 
-<h2>11. Cambios en esta política</h2>
-<p>Podemos actualizar esta política. La fecha de la última actualización figura al comienzo de la página.</p>
+<h2>7. Dónde se guardan y cómo se protegen</h2>
+<p>Hoy la aplicación funciona en un equipo del titular y los datos se guardan en ese equipo. Si en el futuro pasa a un servidor, este tendrá conexión segura (HTTPS) y se actualizará esta política.</p>
+<ul>
+<li>Los tokens se guardan cifrados y nunca se muestran en pantalla ni en los registros.</li>
+<li>Las contraseñas de los usuarios se guardan como resumen cifrado (scrypt).</li>
+<li>La sesión usa una cookie firmada que el navegador no deja leer a otros programas de la página. Tras 5 intentos fallidos, el ingreso de ese usuario se bloquea 15 minutos.</li>
+<li>Bloquear a un usuario o cambiar su contraseña cierra sus sesiones abiertas en el momento.</li>
+<li>Se hace una copia de seguridad diaria de la base de datos en el mismo equipo.</li>
+</ul>
+<p>Aplicamos medidas razonables para proteger los datos, aunque ningún sistema es completamente infalible. Si ocurriera un incidente de seguridad que afecte datos personales, avisaremos a las personas afectadas y, cuando corresponda, a la autoridad de control.</p>
+
+<h2>8. Cuánto tiempo conservamos los datos</h2>
+<table>
+<tr><th>Dato</th><th>Plazo</th></tr>
+<tr><td>Tokens de las cuentas conectadas</td><td>Mientras la cuenta esté conectada. Al desconectarla se borran.</td></tr>
+<tr><td>Videos cargados para publicar</td><td>Hasta terminar la publicación; si falla, hasta 24 horas (para poder reintentar). Los videos programados, hasta su fecha.</td></tr>
+<tr><td>Videos preparados con la edición de videos</td><td>Quedan en la carpeta del equipo que eligió el usuario; la aplicación no los copia a otro lado.</td></tr>
+<tr><td>Identificadores y estadísticas de publicaciones</td><td>Mientras se usen para las estadísticas; se pueden borrar a pedido.</td></tr>
+<tr><td>Registro de actividad</td><td>12 meses.</td></tr>
+<tr><td>Cuentas de usuarios autorizados</td><td>Hasta que el titular quita el acceso.</td></tr>
+<tr><td>Acuerdos de confidencialidad firmados</td><td>Mientras dure el acceso y hasta 5 años después, que es el plazo de las obligaciones de confidencialidad, para poder acreditarlas si hiciera falta.</td></tr>
+<tr><td>Copias de seguridad</td><td>Las últimas 14 (una por día).</td></tr>
+</table>
+
+<h2>9. Cookies</h2>
+<p>La aplicación usa <strong>una sola cookie</strong>, necesaria para mantener la sesión iniciada (dura hasta 30 días o hasta cerrar sesión), y cookies temporales de pocos minutos mientras se conecta una red social. No usamos cookies de publicidad ni de seguimiento, ni herramientas de analítica de terceros.</p>
+
+<h2>10. Cómo revocar el acceso y eliminar tus datos</h2>
+<p>Podés desconectar una cuenta en cualquier momento desde la aplicación (pestaña Cuentas), o revocar el acceso directamente desde la plataforma:</p>
+<ul>
+<li><strong>Google / YouTube:</strong> en <a href="https://myaccount.google.com/permissions">la configuración de tu cuenta de Google</a>, sección «Apps y servicios de terceros».</li>
+<li><strong>Instagram y Facebook:</strong> en la configuración de tu cuenta, sección «Integraciones comerciales» o «Apps y sitios web».</li>
+<li><strong>TikTok:</strong> en la configuración de tu cuenta, sección «Seguridad» → «Apps y servicios autorizados».</li>
+</ul>
+<p><strong>Eliminación de datos:</strong> para pedir que eliminemos los datos que guardamos sobre vos o sobre tu cuenta (incluidos los datos recibidos de Facebook o Instagram), escribinos a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> con el asunto «Eliminar mis datos» e indicá la cuenta. Los eliminaremos en un plazo máximo de 30 días y te confirmaremos por el mismo medio. Algunos datos pueden conservarse si una ley lo exige o para defender derechos (por ejemplo, un acuerdo de confidencialidad firmado, por el plazo indicado en el punto 8).</p>
+
+<h2>11. Tus derechos según la ley uruguaya</h2>
+<p>De acuerdo con la Ley N.º 18.331 de Protección de Datos Personales y Acción de Habeas Data, tenés derecho a <strong>saber qué datos tuyos tratamos</strong> y a pedir que se <strong>rectifiquen, actualicen, completen o supriman</strong>. Podés ejercerlo escribiendo a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>; responderemos dentro de los plazos que fija la ley. Si no quedás conforme, podés presentar una denuncia ante la Unidad Reguladora y de Control de Datos Personales (URCDP), en <a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/">gub.uy/urcdp</a>.</p>
+
+<h2>12. Menores de edad</h2>
+<p>La aplicación no está dirigida a menores de 18 años y no se dan accesos a menores.</p>
+
+<h2>13. Cambios en esta política</h2>
+<p>Podemos actualizar esta política, por ejemplo si la aplicación incorpora funciones o servicios nuevos. La fecha de la última actualización figura al comienzo. Si el cambio es importante, se avisará a los usuarios autorizados dentro de la aplicación.</p>
 
 <h1 id="terminos" style="font-size:24px;margin-top:40px">Términos de uso</h1>
 
-<h2>1. Uso permitido</h2>
-<p>Plan Alfa es una herramienta de uso personal. Solo puede usarse para publicar contenido propio y original en cuentas que pertenezcan o sean administradas legítimamente por el titular.</p>
+<h2>1. Quién puede usarla</h2>
+<p>Plan Alfa es una herramienta privada. Solo pueden usarla el titular y los usuarios autorizados por él, cada uno con su propio usuario y contraseña, que son personales e intransferibles. Los usuarios con rol «usuario» deben firmar y tener aprobado el acuerdo de confidencialidad antes de usarla.</p>
 
-<h2>2. Contenido</h2>
-<p>El titular es el único responsable del contenido que publica y declara tener los derechos necesarios sobre él. El contenido debe respetar los términos y normas de cada plataforma (YouTube, Instagram, Facebook y TikTok).</p>
+<h2>2. Uso permitido</h2>
+<p>Solo puede usarse para publicar y gestionar contenido propio y original en cuentas que pertenezcan al titular o que este administre legítimamente, y siempre a través de las interfaces oficiales de cada plataforma. No está permitido:</p>
+<ul>
+<li>compartir el usuario o la contraseña, o dejar que otra persona use la sesión;</li>
+<li>usar la aplicación o las cuentas conectadas para fines personales o ajenos a lo que indique el titular;</li>
+<li>copiar, descargar o difundir información de la aplicación fuera de lo autorizado;</li>
+<li>intentar acceder a funciones, datos o cuentas no autorizadas, o eludir las medidas de seguridad;</li>
+<li>automatizar acciones en las plataformas por fuera de sus APIs oficiales o contra sus términos.</li>
+</ul>
 
-<h2>3. Disponibilidad</h2>
+<h2>3. Contenido</h2>
+<p>El titular es responsable del contenido que se publica y declara tener los derechos necesarios sobre él. El contenido debe respetar la ley y las normas de cada plataforma (YouTube, Instagram, Facebook y TikTok). Los usuarios autorizados solo publican lo que el titular les indica.</p>
+
+<h2>4. Suspensión del acceso</h2>
+<p>El titular puede bloquear o quitar el acceso de cualquier usuario en cualquier momento, en especial si incumple estos términos o el acuerdo de confidencialidad.</p>
+
+<h2>5. Propiedad</h2>
+<p>La aplicación, su diseño, su código y la información que contiene pertenecen al titular. El uso de la aplicación no da a los usuarios ningún derecho sobre ella ni sobre las cuentas conectadas.</p>
+
+<h2>6. Disponibilidad</h2>
 <p>El servicio se ofrece tal como está, sin garantía de disponibilidad continua. Las publicaciones dependen del funcionamiento y de los límites de las plataformas externas, que pueden cambiar o fallar sin aviso.</p>
 
-<h2>4. Limitación de responsabilidad</h2>
-<p>En la medida permitida por la ley, el responsable no responde por pérdidas derivadas de fallas, límites o cambios en las plataformas conectadas, ni por restricciones o suspensiones que ellas apliquen a las cuentas.</p>
+<h2>7. Limitación de responsabilidad</h2>
+<p>En la medida permitida por la ley, el titular no responde por pérdidas derivadas de fallas, límites o cambios en las plataformas conectadas, ni por restricciones o suspensiones que ellas apliquen a las cuentas.</p>
 
-<h2>5. Ley aplicable</h2>
-<p>Estos términos se rigen por las leyes de la República Oriental del Uruguay.</p>
+<h2>8. Ley aplicable</h2>
+<p>Estos términos se rigen por las leyes de la República Oriental del Uruguay. Cualquier controversia se someterá a los tribunales competentes de la República Oriental del Uruguay.</p>
 
-<h2>6. Contacto</h2>
-<p>Consultas: facugonz130130@gmail.com.</p>
+<h2>9. Contacto</h2>
+<p>Consultas: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>.</p>
 </main>
 </body>
 </html>
