@@ -90,6 +90,7 @@ a{color:inherit}
 <li>Mostrar las estadísticas y armar los informes que se entregan a cada cliente.</li>
 <li>Avisar al titular, por Telegram, de publicaciones hechas o fallidas, recordatorios y permisos por vencer.</li>
 <li>Mandarle a cada cliente sus informes por correo electrónico y, si vincula su Telegram, avisos de su cuenta (publicaciones hechas, borradores de TikTok listos, un resumen diario y sus informes) y respuestas a sus consultas. El cliente solo recibe y consulta datos de su propia cuenta, y desde Telegram no puede publicar ni cambiar nada.</li>
+<li>Mostrarle a cada cliente, en un <strong>panel web de solo lectura</strong>, las estadísticas, las publicaciones programadas y los informes de su propia cuenta. Se entra sin usuario ni contraseña: con un enlace privado que le da el titular, o con un enlace de un solo uso que le manda el bot de Telegram cuando escribe /panel. El cliente no ve datos de otras cuentas ni puede cambiar nada.</li>
 <li>Controlar quién entra a la aplicación, detectar ingresos desde dispositivos nuevos, proteger las cuentas conectadas y dejar constancia de las acciones realizadas.</li>
 <li>Gestionar los acuerdos de confidencialidad de los usuarios autorizados.</li>
 </ul>
@@ -145,6 +146,7 @@ a{color:inherit}
 <tr><td>Videos preparados con la edición de videos</td><td>Quedan en la carpeta del equipo que eligió el usuario; la aplicación no los copia a otro lado.</td></tr>
 <tr><td>Identificadores y estadísticas de publicaciones y de las cuentas</td><td>Mientras se presta el servicio y durante 12 meses después de terminado, para poder armar informes y atender consultas o reclamos sobre el servicio prestado. Pasado ese plazo se borran.</td></tr>
 <tr><td>Informes de estadísticas</td><td>Mientras se presta el servicio y durante 12 meses después de terminado. Pasado ese plazo se borran.</td></tr>
+<tr><td>Enlace privado del panel del cliente</td><td>Hasta que vence (90 días, 1 año o sin vencimiento, según lo elija el titular), se anula o termina el servicio. Solo se guarda una huella del enlace, no el enlace.</td></tr>
 <tr><td>Correo del cliente y chat de Telegram vinculado</td><td>Mientras se presta el servicio. El chat se borra al desvincularlo y ambos se borran al terminar el servicio o a pedido del cliente.</td></tr>
 <tr><td>Registro de accesos y registro de actividad</td><td>12 meses.</td></tr>
 <tr><td>Cuentas de usuarios autorizados</td><td>Hasta que el titular quita el acceso.</td></tr>
@@ -158,6 +160,7 @@ a{color:inherit}
 <li><strong>Cookie de sesión</strong>: mantiene la sesión iniciada (dura hasta 30 días o hasta cerrar sesión).</li>
 <li><strong>Cookie de dispositivo</strong>: un número al azar, firmado, que dura 2 años y sirve para avisar al titular cuando una cuenta entra desde un navegador nuevo.</li>
 <li><strong>Cookies temporales</strong> de pocos minutos mientras se conecta una red social.</li>
+<li><strong>Cookie del panel del cliente</strong>: firmada, mantiene abierto el panel de solo lectura en ese navegador hasta 30 días (o menos, si el enlace vence antes). Deja de valer si se anula el enlace o se desvincula el Telegram, y se borra con «Salir de este navegador».</li>
 </ul>
 <p>No usamos cookies de publicidad ni de seguimiento, ni herramientas de analítica de terceros. La página pública de planes no usa cookies.</p>
 
@@ -168,6 +171,7 @@ a{color:inherit}
 <li><strong>Instagram y Facebook:</strong> en la configuración de tu cuenta, sección «Integraciones comerciales» o «Apps y sitios web», o quitando al titular como administrador de tu página.</li>
 <li><strong>TikTok:</strong> en la configuración de tu cuenta, sección «Seguridad» → «Apps y servicios autorizados».</li>
 <li><strong>Telegram:</strong> para dejar de recibir avisos, bloqueá el bot o pedinos que desvinculemos tu chat.</li>
+<li><strong>Panel del cliente:</strong> tocá «Salir de este navegador» en el panel, o pedinos que anulemos tu enlace.</li>
 </ul>
 <p><strong>Eliminación de datos:</strong> para pedir que eliminemos los datos que guardamos sobre vos o sobre tu cuenta (incluidos los datos recibidos de Facebook o Instagram, las estadísticas y los informes), escribinos a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> con el asunto «Eliminar mis datos» e indicá la cuenta. Los eliminaremos en un plazo máximo de 30 días y te confirmaremos por el mismo medio. Algunos datos pueden conservarse si una ley lo exige o para defender derechos (por ejemplo, un acuerdo de confidencialidad firmado, por el plazo indicado en el punto 8). Las copias de seguridad se van reemplazando solas en los plazos del punto 8.</p>
 
@@ -281,6 +285,7 @@ a{color:inherit}
 <li>Showing statistics and building the reports delivered to each client.</li>
 <li>Notifying the owner, via Telegram, of successful or failed posts, reminders and permissions about to expire.</li>
 <li>Sending each client their reports by email and, if they link their Telegram, updates about their account (published posts, TikTok drafts ready, a daily summary and their reports) and answers to their questions. Clients only receive and check data about their own account, and they cannot publish or change anything from Telegram.</li>
+<li>Showing each client, on a <strong>read-only web dashboard</strong>, the statistics, scheduled posts and reports of their own account. It is accessed without a username or password: through a private link provided by the owner, or through a single-use link sent by the Telegram bot when the client types /dashboard. Clients cannot see data from other accounts or change anything.</li>
 <li>Controlling who accesses the application, detecting logins from new devices, protecting the connected accounts and keeping a record of the actions taken.</li>
 <li>Managing the confidentiality agreements of authorized users.</li>
 </ul>
@@ -336,6 +341,7 @@ a{color:inherit}
 <tr><td>Videos prepared with video editing</td><td>They stay in the folder on the computer chosen by the user; the application does not copy them anywhere else.</td></tr>
 <tr><td>Identifiers and statistics of posts and accounts</td><td>While the service is provided and for 12 months after it ends, in order to build reports and handle questions or claims about the service provided. After that period they are deleted.</td></tr>
 <tr><td>Statistics reports</td><td>While the service is provided and for 12 months after it ends. After that period they are deleted.</td></tr>
+<tr><td>Private link to the client dashboard</td><td>Until it expires (90 days, 1 year or no expiry, as chosen by the owner), is revoked or the service ends. Only a fingerprint of the link is stored, not the link itself.</td></tr>
 <tr><td>Client email and linked Telegram chat</td><td>While the service is provided. The chat is deleted when it is unlinked, and both are deleted when the service ends or at the client's request.</td></tr>
 <tr><td>Access log and activity log</td><td>12 months.</td></tr>
 <tr><td>Authorized user accounts</td><td>Until the owner removes access.</td></tr>
@@ -349,6 +355,7 @@ a{color:inherit}
 <li><strong>Session cookie</strong>: keeps you signed in (it lasts up to 30 days or until you sign out).</li>
 <li><strong>Device cookie</strong>: a random, signed number that lasts 2 years and is used to notify the owner when an account signs in from a new browser.</li>
 <li><strong>Temporary cookies</strong> lasting a few minutes while a social network is being connected.</li>
+<li><strong>Client dashboard cookie</strong>: signed; it keeps the read-only dashboard open in that browser for up to 30 days (or less, if the link expires earlier). It stops working if the link is revoked or the Telegram chat is unlinked, and it is deleted with «Sign out of this browser».</li>
 </ul>
 <p>We do not use advertising or tracking cookies, or third-party analytics tools. The public plans page does not use cookies.</p>
 
@@ -359,6 +366,7 @@ a{color:inherit}
 <li><strong>Instagram and Facebook:</strong> in your account settings, «Business integrations» or «Apps and websites» section, or by removing the owner as an administrator of your page.</li>
 <li><strong>TikTok:</strong> in your account settings, «Security» → «Authorized apps and services».</li>
 <li><strong>Telegram:</strong> to stop receiving notifications, block the bot or ask us to unlink your chat.</li>
+<li><strong>Client dashboard:</strong> tap «Sign out of this browser» on the dashboard, or ask us to revoke your link.</li>
 </ul>
 <p><strong>Data deletion:</strong> to request that we delete the data we store about you or your account (including data received from Facebook or Instagram, statistics and reports), write to <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> with the subject «Delete my data» and indicate the account. We will delete it within a maximum of 30 days and confirm it to you by the same means. Some data may be kept if required by law or to defend rights (for example, a signed confidentiality agreement, for the period indicated in section 8). Backups are replaced automatically within the periods in section 8.</p>
 
