@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad y términos de uso · Plan Alfa</title>
+<title>Política de privacidad y términos de uso · Privacy policy and terms · Plan Alfa</title>
 <style>
 :root{--bg:#fff;--text:#1d1d1b;--muted:#6b6a65;--line:#e2e0da;color-scheme:light dark}
 @media (prefers-color-scheme:dark){:root{--bg:#161615;--text:#efeee9;--muted:#a09f98;--line:#37362f}}
@@ -16,87 +16,123 @@ h3{font-size:16px;margin:18px 0 4px}
 table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}
 th,td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}
 a{color:inherit}
+.idioma-sel{position:sticky;top:0;display:flex;justify-content:flex-end;padding:10px 0 0;background:var(--bg)}
+.idioma-sel span{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.idioma-sel button{padding:4px 12px;border:0;background:none;color:var(--muted);font:600 12px system-ui,sans-serif;cursor:pointer}
+.idioma-sel button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
+<!-- Español e inglés (6/12/2026, pedido por Facu): se elige con ?lang=en / ?lang=es, si no lo que eligió antes
+     (localStorage godseye.idioma) y si no el idioma del navegador (español → español; otro → inglés). -->
+<div class="idioma-sel" role="group" aria-label="Idioma / Language"><span><button type="button" data-l="es">ES</button><button type="button" data-l="en">EN</button></span></div>
+<div data-version="es" lang="es">
 <h1>Política de privacidad y términos de uso</h1>
-<p class="meta">Plan Alfa (interfaz «God's Eye») · Última actualización: 2 de diciembre de 2026</p>
+<p class="meta">Plan Alfa (interfaz «God's Eye») · Última actualización: 6 de diciembre de 2026</p>
 
 <p>Este documento explica qué datos trata la aplicación Plan Alfa, para qué, durante cuánto tiempo y qué derechos tenés. Al final están los términos de uso. Está escrito en lenguaje simple a propósito.</p>
 
 <h1 style="font-size:24px;margin-top:32px">Política de privacidad</h1>
 
 <h2>1. Quién es el responsable</h2>
-<p>Plan Alfa es una herramienta privada operada por <strong>Facundo Vicente González Techera</strong>, con domicilio en la República Oriental del Uruguay, quien es el responsable de la base de datos en los términos de la Ley N.º 18.331 de Protección de Datos Personales.</p>
+<p>Plan Alfa es una herramienta operada por <strong>Facundo Vicente González Techera</strong>, con domicilio en la República Oriental del Uruguay, quien es el responsable de la base de datos en los términos de la Ley N.º 18.331 de Protección de Datos Personales.</p>
 <p>Contacto para cualquier consulta sobre privacidad: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>. Sitio: <a href="https://facugonz130130-lang.github.io/plan-alfa/">facugonz130130-lang.github.io/plan-alfa</a>.</p>
 
 <h2>2. Qué hace la aplicación</h2>
-<p>Plan Alfa permite cargar videos propios con su título, descripción y hashtags, y publicarlos en cuentas de YouTube, Instagram, Facebook y TikTok que pertenecen al titular o que este administra legítimamente. También permite programar publicaciones, ver estadísticas de lo publicado (vistas, me gusta, comentarios y similares) y preparar videos (cortar silencios y agregar subtítulos) antes de publicarlos.</p>
-<p>La aplicación <strong>no está abierta al público</strong>. Solo pueden entrar el titular y las personas a las que él les da un usuario y una contraseña («usuarios autorizados»), quienes antes de usarla deben firmar un acuerdo de confidencialidad.</p>
+<p>Plan Alfa permite cargar videos con su título, descripción y hashtags, y publicarlos en cuentas de YouTube, Instagram, Facebook y TikTok. También permite programar publicaciones, ver estadísticas de lo publicado y de las cuentas (vistas, me gusta, comentarios, seguidores y similares), armar informes de esas estadísticas y preparar videos (cortes, subtítulos y edición) antes de publicarlos.</p>
+<p>Se usa con dos tipos de cuentas:</p>
+<ul>
+<li><strong>Las cuentas del titular</strong>, para publicar su propio contenido.</li>
+<li><strong>Las cuentas de clientes</strong> que contratan el servicio de gestión de redes. En ese caso, el cliente es el dueño de sus cuentas y de su contenido, y autoriza la conexión (por ejemplo, agregando al titular como administrador de su página o iniciando sesión una vez para dar permiso). Solo se publica lo que se acuerda con el cliente.</li>
+</ul>
+<p>La aplicación <strong>no está abierta al público</strong>. Solo pueden entrar el titular y las personas a las que él les da un usuario y una contraseña («usuarios autorizados»), quienes antes de usarla deben firmar un acuerdo de confidencialidad. La única parte pública es la página de planes y precios, y esta política.</p>
 
 <h2>3. Qué datos tratamos</h2>
-<h3>a) De las cuentas de redes sociales conectadas</h3>
+<h3>a) De las cuentas de redes sociales conectadas (del titular o de clientes)</h3>
 <ul>
 <li><strong>Credenciales de acceso (tokens)</strong> que cada plataforma entrega cuando se autoriza la conexión. Se guardan cifrados. No guardamos las contraseñas de esas cuentas.</li>
 <li>Identificadores y nombres públicos de las cuentas (por ejemplo, el nombre del canal, de la página o del perfil).</li>
-<li>Los identificadores de cada publicación hecha desde la aplicación y sus <strong>estadísticas</strong> (vistas, me gusta, comentarios, compartidos o interacciones totales, según lo que entregue cada plataforma). No guardamos el texto de los comentarios ni datos de las personas que interactúan.</li>
+<li>Los identificadores de cada publicación hecha desde la aplicación y sus <strong>estadísticas</strong> (vistas, me gusta, comentarios, compartidos o interacciones totales, según lo que entregue cada plataforma).</li>
+<li><strong>Estadísticas de la cuenta</strong>: cantidad de seguidores o suscriptores y números agregados por día (vistas, alcance, interacciones, nuevos seguidores), tal como los entrega cada plataforma, y una foto diaria de los totales para ver su evolución.</li>
+<li>No guardamos el texto de los comentarios ni datos de las personas que interactúan con las publicaciones. Las estadísticas son números totales, no datos de personas.</li>
 </ul>
 <h3>b) Del contenido</h3>
 <ul>
 <li>Los videos, títulos, descripciones, hashtags, firmas y fechas de programación que se cargan para publicar.</li>
-<li>Para la edición de videos: la transcripción del audio, que se hace <strong>en el mismo equipo</strong> con un programa de reconocimiento de voz (Whisper) sin enviar el audio a ningún servicio externo. La transcripción se usa solo para generar los subtítulos y se borra al terminar.</li>
-<li>Tipografías y estilos de subtítulos que se suban o guarden.</li>
+<li>Para la edición de videos: la transcripción del audio, que se hace en el equipo del titular con un programa de reconocimiento de voz (Whisper), sin enviar el audio a otro servicio. Algunas funciones de edición usan el asistente de inteligencia artificial Claude, de Anthropic, que recibe la transcripción en texto y, cuando hace falta, imágenes del video, solo para decidir los cortes y la edición (ver punto 6).</li>
+<li>Tipografías, estilos de subtítulos y carpetas de referencia que se suban o guarden.</li>
 </ul>
-<h3>c) De los usuarios autorizados</h3>
+<h3>c) Informes</h3>
+<ul>
+<li>Los <strong>informes de estadísticas</strong> (en PDF, en español y en inglés) que se arman para cada cuenta o cliente, con sus números, gráficos y videos del período, y la fecha en que el cliente empezó el servicio.</li>
+<li><strong>Datos de contacto del cliente</strong>: el correo electrónico donde recibe sus informes y el idioma que eligió (español o inglés). Si el cliente vincula su Telegram, el identificador y el nombre de su chat.</li>
+</ul>
+<h3>d) De los usuarios autorizados</h3>
 <ul>
 <li>Nombre, nombre de usuario, rol y fecha del último ingreso.</li>
 <li>La contraseña, guardada <strong>solo como un resumen cifrado</strong> (scrypt con sal propia): nadie, ni siquiera el titular, puede leerla.</li>
 <li>El <strong>acuerdo de confidencialidad firmado</strong> que cada usuario sube (escaneo o fotos), que puede contener su nombre, documento de identidad, domicilio y firma, junto con la fecha de envío y de aprobación o rechazo.</li>
+<li>Un <strong>registro de accesos</strong>: cada ingreso, salida, contraseña incorrecta o cierre por inactividad, con la fecha, la dirección IP y el tipo de dispositivo y navegador (por ejemplo, «Chrome en Windows»). No se usa la IP para saber la ubicación.</li>
 <li>Un <strong>registro de actividad</strong>: qué acciones se hicieron en la aplicación (por ejemplo, publicaciones, errores, conexiones, altas y bajas de usuarios), con fecha y, cuando corresponde, quién las hizo.</li>
 </ul>
-<h3>d) Datos técnicos</h3>
+<h3>e) Datos técnicos</h3>
 <ul>
-<li>Una cookie de sesión necesaria para mantener la sesión iniciada (ver punto 9).</li>
-<li>Algunas preferencias de pantalla (por ejemplo, la última pestaña abierta) se guardan en el propio navegador de cada usuario y no se envían a nadie.</li>
+<li>Las cookies descritas en el punto 9.</li>
+<li>Algunas preferencias de pantalla (por ejemplo, la última página abierta o el idioma elegido) se guardan en el propio navegador de cada persona y no se envían a nadie.</li>
+<li>La página pública de planes no pide datos personales. Si alguien toca «Adquirir este plan» o «Negociar con el propietario», se abre WhatsApp con un mensaje armado con el plan elegido; ese mensaje lo manda la propia persona, si quiere, y se rige por las condiciones de WhatsApp.</li>
 </ul>
 
 <h2>4. Para qué usamos los datos</h2>
 <ul>
-<li>Publicar el contenido del titular en sus propias cuentas y mostrar el estado de cada publicación.</li>
-<li>Mostrar las estadísticas de lo publicado.</li>
-<li>Controlar quién entra a la aplicación, proteger las cuentas conectadas y dejar constancia de las acciones realizadas.</li>
+<li>Publicar el contenido en las cuentas correspondientes y mostrar el estado de cada publicación.</li>
+<li>Mostrar las estadísticas y armar los informes que se entregan a cada cliente.</li>
+<li>Avisar al titular, por Telegram, de publicaciones hechas o fallidas, recordatorios y permisos por vencer.</li>
+<li>Mandarle a cada cliente sus informes por correo electrónico y, si vincula su Telegram, avisos de su cuenta (publicaciones hechas, borradores de TikTok listos, un resumen diario y sus informes) y respuestas a sus consultas. El cliente solo recibe y consulta datos de su propia cuenta, y desde Telegram no puede publicar ni cambiar nada.</li>
+<li>Controlar quién entra a la aplicación, detectar ingresos desde dispositivos nuevos, proteger las cuentas conectadas y dejar constancia de las acciones realizadas.</li>
 <li>Gestionar los acuerdos de confidencialidad de los usuarios autorizados.</li>
 </ul>
-<p>No vendemos datos, no los usamos para publicidad, no armamos perfiles de personas y no los cedemos a terceros con otros fines.</p>
-<p>Los datos de las cuentas conectadas se tratan porque el titular de esas cuentas autoriza la conexión. Los datos de los usuarios autorizados se tratan para cumplir el vínculo que tienen con el titular y con su consentimiento, que dan al aceptar el acceso y firmar el acuerdo de confidencialidad.</p>
+<p>No vendemos datos, no los usamos para publicidad, no armamos perfiles de personas y no los cedemos a terceros con otros fines. Los datos de un cliente no se muestran a otros clientes.</p>
+<p>Los datos de las cuentas conectadas se tratan porque el dueño de cada cuenta (el titular o el cliente) autoriza la conexión y, en el caso de los clientes, para prestar el servicio contratado. Los datos de los usuarios autorizados se tratan para cumplir el vínculo que tienen con el titular y con su consentimiento, que dan al aceptar el acceso y firmar el acuerdo de confidencialidad.</p>
 
 <h2>5. Quién puede ver los datos</h2>
 <ul>
 <li><strong>El titular</strong>, como responsable.</li>
-<li><strong>Los usuarios autorizados</strong> ven y usan las funciones de la aplicación (incluidas las cuentas conectadas y sus estadísticas), pero no ven tokens, contraseñas ni los acuerdos firmados de otras personas. Están obligados a guardar confidencialidad.</li>
-<li>Los acuerdos de confidencialidad firmados solo los ven el titular y la persona que los subió.</li>
+<li><strong>Los usuarios autorizados</strong> ven y usan las funciones de la aplicación (incluidas las cuentas conectadas, sus estadísticas e informes), pero no ven tokens, contraseñas ni los acuerdos firmados de otras personas. Están obligados a guardar confidencialidad.</li>
+<li><strong>Cada cliente</strong> recibe los informes y la información de sus propias cuentas.</li>
+<li>Los acuerdos de confidencialidad firmados solo los ven el titular, los administradores que él designe y la persona que los subió.</li>
 </ul>
 
 <h2>6. Servicios de terceros</h2>
 <p>La aplicación se conecta solo a las interfaces oficiales (APIs) de estas plataformas, que tratan los datos según sus propias políticas:</p>
 <ul>
-<li><strong>Google / YouTube</strong> (YouTube Data API). Esta aplicación utiliza los servicios de la API de YouTube. Al usarla, aceptás quedar sujeto a los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>. La política de privacidad de Google está disponible en <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+<li><strong>Google / YouTube</strong> (YouTube Data API y YouTube Analytics API). Esta aplicación utiliza los servicios de la API de YouTube. Al usarla, aceptás quedar sujeto a los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>. La política de privacidad de Google está disponible en <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
 <li><strong>Meta</strong> (Instagram y Facebook): <a href="https://www.facebook.com/privacy/policy">política de privacidad de Meta</a>.</li>
 <li><strong>TikTok</strong>: <a href="https://www.tiktok.com/legal/privacy-policy">política de privacidad de TikTok</a>.</li>
 </ul>
 <p>El uso y la transferencia de información recibida de las APIs de Google por parte de Plan Alfa cumplen con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
-<p>Las páginas públicas (esta política y la página de regreso de TikTok) se alojan en GitHub Pages, que no recibe datos de la aplicación. La primera vez que se usa la edición de videos, el programa de reconocimiento de voz descarga su modelo desde Hugging Face; en esa descarga no se envía ningún dato de la aplicación.</p>
-<p><strong>Transferencia internacional:</strong> como esas plataformas operan fuera de Uruguay, al publicar se envían a sus servidores (principalmente en Estados Unidos) el contenido y los datos necesarios para la publicación. Esto ocurre porque el titular de la cuenta lo pide al conectar su cuenta y publicar.</p>
+<p>Además, se usan estos proveedores:</p>
+<ul>
+<li><strong>Hetzner Online GmbH</strong>: el servidor donde funciona la aplicación y se guardan los datos, ubicado en Helsinki (Finlandia, Unión Europea).</li>
+<li><strong>Google (Gmail)</strong>: los correos con los informes se envían desde una cuenta de Gmail del titular. <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</li>
+<li><strong>Telegram</strong>: los avisos al titular (títulos de publicaciones, nombre de la cuenta, hora y errores) y los informes en PDF se mandan al chat de Telegram del titular. A los clientes que vinculan su Telegram les llegan solo los avisos e informes de su propia cuenta. <a href="https://telegram.org/privacy">Política de privacidad de Telegram</a>.</li>
+<li><strong>Anthropic</strong> (asistente Claude): solo en las funciones de edición de video que lo usan, recibe la transcripción y, cuando hace falta, imágenes del video. <a href="https://www.anthropic.com/legal/privacy">Política de privacidad de Anthropic</a>.</li>
+<li><strong>Let's Encrypt</strong> y <strong>DuckDNS</strong>: el certificado de seguridad (https) y el nombre de la dirección del servidor. No reciben datos de la aplicación.</li>
+<li><strong>GitHub Pages</strong>: aloja una copia de esta política y la página de regreso de TikTok. No recibe datos de la aplicación.</li>
+<li><strong>Hugging Face</strong>: de donde el programa de reconocimiento de voz descarga su modelo la primera vez. En esa descarga no se envía ningún dato de la aplicación.</li>
+</ul>
+<p><strong>Transferencia internacional:</strong> los datos se guardan en un servidor en la Unión Europea, que cuenta con un nivel de protección de datos reconocido como adecuado por Uruguay. Además, como las plataformas y algunos proveedores operan fuera de Uruguay, se envían a sus servidores (principalmente en Estados Unidos) el contenido y los datos necesarios para publicar, para los avisos o para la edición. Esto ocurre porque el dueño de la cuenta lo pide al conectarla y publicar, o para prestar el servicio contratado.</p>
 
 <h2>7. Dónde se guardan y cómo se protegen</h2>
-<p>Hoy la aplicación funciona en un equipo del titular y los datos se guardan en ese equipo. Si en el futuro pasa a un servidor, este tendrá conexión segura (HTTPS) y se actualizará esta política.</p>
+<p>La aplicación funciona en un servidor propio contratado a Hetzner, en Helsinki (Finlandia), con conexión segura (HTTPS). Algunas tareas de edición de video se hacen en el equipo del titular.</p>
 <ul>
 <li>Los tokens se guardan cifrados y nunca se muestran en pantalla ni en los registros.</li>
 <li>Las contraseñas de los usuarios se guardan como resumen cifrado (scrypt).</li>
-<li>La sesión usa una cookie firmada que el navegador no deja leer a otros programas de la página. Tras 5 intentos fallidos, el ingreso de ese usuario se bloquea 15 minutos.</li>
-<li>Bloquear a un usuario o cambiar su contraseña cierra sus sesiones abiertas en el momento.</li>
-<li>Se hace una copia de seguridad diaria de la base de datos en el mismo equipo.</li>
+<li>El servidor tiene cortafuegos, actualizaciones de seguridad automáticas y acceso de administración solo con llave criptográfica.</li>
+<li>La sesión usa una cookie firmada que el navegador no deja leer a otros programas de la página. Tras 5 intentos fallidos, el ingreso de ese usuario se bloquea 15 minutos, y el titular recibe un aviso cuando alguien entra desde un dispositivo nuevo.</li>
+<li>Bloquear a un usuario o cambiar su contraseña cierra sus sesiones abiertas en el momento. Las cuentas con rol «usuario» se cierran solas tras un tiempo sin actividad.</li>
+<li>Se hace una copia de seguridad diaria de la base de datos en el servidor, y el equipo del titular baja una copia cada pocas horas (en esas copias los tokens siguen cifrados).</li>
 </ul>
 <p>Aplicamos medidas razonables para proteger los datos, aunque ningún sistema es completamente infalible. Si ocurriera un incidente de seguridad que afecte datos personales, avisaremos a las personas afectadas y, cuando corresponda, a la autoridad de control.</p>
 
@@ -105,61 +141,73 @@ a{color:inherit}
 <tr><th>Dato</th><th>Plazo</th></tr>
 <tr><td>Tokens de las cuentas conectadas</td><td>Mientras la cuenta esté conectada. Al desconectarla se borran.</td></tr>
 <tr><td>Videos cargados para publicar</td><td>Hasta terminar la publicación; si falla, hasta 24 horas (para poder reintentar). Los videos programados, hasta su fecha.</td></tr>
+<tr><td>Videos recibidos en el servidor para publicar más tarde</td><td>30 días, o antes si se borran.</td></tr>
 <tr><td>Videos preparados con la edición de videos</td><td>Quedan en la carpeta del equipo que eligió el usuario; la aplicación no los copia a otro lado.</td></tr>
-<tr><td>Identificadores y estadísticas de publicaciones</td><td>Mientras se usen para las estadísticas; se pueden borrar a pedido.</td></tr>
-<tr><td>Registro de actividad</td><td>12 meses.</td></tr>
+<tr><td>Identificadores y estadísticas de publicaciones y de las cuentas</td><td>Mientras se presta el servicio y hasta 12 meses después de terminado, para poder armar informes; se pueden borrar antes a pedido.</td></tr>
+<tr><td>Informes de estadísticas</td><td>Hasta que se borran, o a pedido del cliente.</td></tr>
+<tr><td>Correo del cliente y chat de Telegram vinculado</td><td>Mientras se presta el servicio. El chat se borra al desvincularlo y ambos se borran al terminar el servicio o a pedido del cliente.</td></tr>
+<tr><td>Registro de accesos y registro de actividad</td><td>12 meses.</td></tr>
 <tr><td>Cuentas de usuarios autorizados</td><td>Hasta que el titular quita el acceso.</td></tr>
 <tr><td>Acuerdos de confidencialidad firmados</td><td>Mientras dure el acceso y hasta 5 años después, que es el plazo de las obligaciones de confidencialidad, para poder acreditarlas si hiciera falta.</td></tr>
-<tr><td>Copias de seguridad</td><td>Las últimas 14 (una por día).</td></tr>
+<tr><td>Copias de seguridad</td><td>En el servidor, las últimas 14 (una por día); en el equipo del titular, las últimas 30.</td></tr>
 </table>
 
 <h2>9. Cookies</h2>
-<p>La aplicación usa <strong>una sola cookie</strong>, necesaria para mantener la sesión iniciada (dura hasta 30 días o hasta cerrar sesión), y cookies temporales de pocos minutos mientras se conecta una red social. No usamos cookies de publicidad ni de seguimiento, ni herramientas de analítica de terceros.</p>
+<p>La aplicación usa solo cookies necesarias para funcionar y para la seguridad:</p>
+<ul>
+<li><strong>Cookie de sesión</strong>: mantiene la sesión iniciada (dura hasta 30 días o hasta cerrar sesión).</li>
+<li><strong>Cookie de dispositivo</strong>: un número al azar, firmado, que dura 2 años y sirve para avisar al titular cuando una cuenta entra desde un navegador nuevo.</li>
+<li><strong>Cookies temporales</strong> de pocos minutos mientras se conecta una red social.</li>
+</ul>
+<p>No usamos cookies de publicidad ni de seguimiento, ni herramientas de analítica de terceros. La página pública de planes no usa cookies.</p>
 
 <h2>10. Cómo revocar el acceso y eliminar tus datos</h2>
-<p>Podés desconectar una cuenta en cualquier momento desde la aplicación (pestaña Cuentas), o revocar el acceso directamente desde la plataforma:</p>
+<p>Podés desconectar una cuenta en cualquier momento pidiéndolo, desde la aplicación (Cuentas) o revocando el acceso directamente desde la plataforma:</p>
 <ul>
 <li><strong>Google / YouTube:</strong> en <a href="https://myaccount.google.com/permissions">la configuración de tu cuenta de Google</a>, sección «Apps y servicios de terceros».</li>
-<li><strong>Instagram y Facebook:</strong> en la configuración de tu cuenta, sección «Integraciones comerciales» o «Apps y sitios web».</li>
+<li><strong>Instagram y Facebook:</strong> en la configuración de tu cuenta, sección «Integraciones comerciales» o «Apps y sitios web», o quitando al titular como administrador de tu página.</li>
 <li><strong>TikTok:</strong> en la configuración de tu cuenta, sección «Seguridad» → «Apps y servicios autorizados».</li>
+<li><strong>Telegram:</strong> para dejar de recibir avisos, bloqueá el bot o pedinos que desvinculemos tu chat.</li>
 </ul>
-<p><strong>Eliminación de datos:</strong> para pedir que eliminemos los datos que guardamos sobre vos o sobre tu cuenta (incluidos los datos recibidos de Facebook o Instagram), escribinos a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> con el asunto «Eliminar mis datos» e indicá la cuenta. Los eliminaremos en un plazo máximo de 30 días y te confirmaremos por el mismo medio. Algunos datos pueden conservarse si una ley lo exige o para defender derechos (por ejemplo, un acuerdo de confidencialidad firmado, por el plazo indicado en el punto 8).</p>
+<p><strong>Eliminación de datos:</strong> para pedir que eliminemos los datos que guardamos sobre vos o sobre tu cuenta (incluidos los datos recibidos de Facebook o Instagram, las estadísticas y los informes), escribinos a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> con el asunto «Eliminar mis datos» e indicá la cuenta. Los eliminaremos en un plazo máximo de 30 días y te confirmaremos por el mismo medio. Algunos datos pueden conservarse si una ley lo exige o para defender derechos (por ejemplo, un acuerdo de confidencialidad firmado, por el plazo indicado en el punto 8). Las copias de seguridad se van reemplazando solas en los plazos del punto 8.</p>
 
 <h2>11. Tus derechos según la ley uruguaya</h2>
-<p>De acuerdo con la Ley N.º 18.331 de Protección de Datos Personales y Acción de Habeas Data, tenés derecho a <strong>saber qué datos tuyos tratamos</strong> y a pedir que se <strong>rectifiquen, actualicen, completen o supriman</strong>. Podés ejercerlo escribiendo a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>; responderemos dentro de los plazos que fija la ley. Si no quedás conforme, podés presentar una denuncia ante la Unidad Reguladora y de Control de Datos Personales (URCDP), en <a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/">gub.uy/urcdp</a>.</p>
+<p>De acuerdo con la Ley N.º 18.331 de Protección de Datos Personales y Acción de Habeas Data, tenés derecho a <strong>saber qué datos tuyos tratamos</strong> y a pedir que se <strong>rectifiquen, actualicen, completen o supriman</strong>. Podés ejercerlo escribiendo a <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>; responderemos dentro de los plazos que fija la ley. Si no quedás conforme, podés presentar una denuncia ante la Unidad Reguladora y de Control de Datos Personales (URCDP), en <a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/">gub.uy/urcdp</a>. Si vivís en otro país, también podés tener los derechos que te dé la ley de tu país; escribinos y los atenderemos.</p>
 
 <h2>12. Menores de edad</h2>
-<p>La aplicación no está dirigida a menores de 18 años y no se dan accesos a menores.</p>
+<p>La aplicación y el servicio no están dirigidos a menores de 18 años y no se dan accesos a menores.</p>
 
 <h2>13. Cambios en esta política</h2>
-<p>Podemos actualizar esta política, por ejemplo si la aplicación incorpora funciones o servicios nuevos. La fecha de la última actualización figura al comienzo. Si el cambio es importante, se avisará a los usuarios autorizados dentro de la aplicación.</p>
+<p>Podemos actualizar esta política, por ejemplo si la aplicación incorpora funciones o servicios nuevos. La fecha de la última actualización figura al comienzo. Si el cambio es importante, se avisará a los usuarios autorizados dentro de la aplicación y a los clientes por el medio de contacto habitual.</p>
 
 <h1 id="terminos" style="font-size:24px;margin-top:40px">Términos de uso</h1>
+<p>Estos términos regulan el uso de la aplicación por el titular y los usuarios autorizados. La prestación del servicio de gestión de redes a cada cliente se rige, además, por lo que se acuerde con ese cliente.</p>
 
 <h2>1. Quién puede usarla</h2>
 <p>Plan Alfa es una herramienta privada. Solo pueden usarla el titular y los usuarios autorizados por él, cada uno con su propio usuario y contraseña, que son personales e intransferibles. Los usuarios con rol «usuario» deben firmar y tener aprobado el acuerdo de confidencialidad antes de usarla.</p>
 
 <h2>2. Uso permitido</h2>
-<p>Solo puede usarse para publicar y gestionar contenido propio y original en cuentas que pertenezcan al titular o que este administre legítimamente, y siempre a través de las interfaces oficiales de cada plataforma. No está permitido:</p>
+<p>Solo puede usarse para publicar y gestionar contenido en cuentas que pertenezcan al titular o a clientes que hayan autorizado la conexión, siempre a través de las interfaces oficiales de cada plataforma. No está permitido:</p>
 <ul>
 <li>compartir el usuario o la contraseña, o dejar que otra persona use la sesión;</li>
 <li>usar la aplicación o las cuentas conectadas para fines personales o ajenos a lo que indique el titular;</li>
-<li>copiar, descargar o difundir información de la aplicación fuera de lo autorizado;</li>
+<li>publicar en la cuenta de un cliente algo que no esté acordado con él;</li>
+<li>copiar, descargar o difundir información de la aplicación fuera de lo autorizado, incluida la de los clientes;</li>
 <li>intentar acceder a funciones, datos o cuentas no autorizadas, o eludir las medidas de seguridad;</li>
 <li>automatizar acciones en las plataformas por fuera de sus APIs oficiales o contra sus términos.</li>
 </ul>
 
 <h2>3. Contenido</h2>
-<p>El titular es responsable del contenido que se publica y declara tener los derechos necesarios sobre él. El contenido debe respetar la ley y las normas de cada plataforma (YouTube, Instagram, Facebook y TikTok). Los usuarios autorizados solo publican lo que el titular les indica.</p>
+<p>El contenido debe respetar la ley y las normas de cada plataforma (YouTube, Instagram, Facebook y TikTok). El titular responde por el contenido propio que publica; cada cliente es responsable del contenido que aporta y declara tener los derechos necesarios sobre él. Los usuarios autorizados solo publican lo que el titular les indica.</p>
 
 <h2>4. Suspensión del acceso</h2>
 <p>El titular puede bloquear o quitar el acceso de cualquier usuario en cualquier momento, en especial si incumple estos términos o el acuerdo de confidencialidad.</p>
 
 <h2>5. Propiedad</h2>
-<p>La aplicación, su diseño, su código y la información que contiene pertenecen al titular. El uso de la aplicación no da a los usuarios ningún derecho sobre ella ni sobre las cuentas conectadas.</p>
+<p>La aplicación, su diseño, su código y la información que contiene pertenecen al titular. Las cuentas y el contenido de cada cliente siguen siendo del cliente. El uso de la aplicación no da a los usuarios ningún derecho sobre ella ni sobre las cuentas conectadas.</p>
 
 <h2>6. Disponibilidad</h2>
-<p>El servicio se ofrece tal como está, sin garantía de disponibilidad continua. Las publicaciones dependen del funcionamiento y de los límites de las plataformas externas, que pueden cambiar o fallar sin aviso.</p>
+<p>El servicio se ofrece tal como está, sin garantía de disponibilidad continua. Las publicaciones y las estadísticas dependen del funcionamiento y de los límites de las plataformas externas, que pueden cambiar o fallar sin aviso.</p>
 
 <h2>7. Limitación de responsabilidad</h2>
 <p>En la medida permitida por la ley, el titular no responde por pérdidas derivadas de fallas, límites o cambios en las plataformas conectadas, ni por restricciones o suspensiones que ellas apliquen a las cuentas.</p>
@@ -169,6 +217,221 @@ a{color:inherit}
 
 <h2>9. Contacto</h2>
 <p>Consultas: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>.</p>
+</div>
+<div data-version="en" lang="en" hidden>
+<h1>Privacy policy and terms of use</h1>
+<p class="meta">Plan Alfa («God's Eye» interface) · Last updated: December 6, 2026</p>
+
+<p>This document explains what data the Plan Alfa application processes, why, for how long, and what rights you have. The terms of use are at the end. It is deliberately written in plain language.</p>
+<p class="meta">This is a translation of the Spanish version. If there is any discrepancy, the Spanish version prevails.</p>
+
+<h1 style="font-size:24px;margin-top:32px">Privacy policy</h1>
+
+<h2>1. Who is responsible</h2>
+<p>Plan Alfa is a tool operated by <strong>Facundo Vicente González Techera</strong>, domiciled in the Oriental Republic of Uruguay, who is the controller of the database under Law No. 18,331 on the Protection of Personal Data.</p>
+<p>Contact for any privacy question: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>. Website: <a href="https://facugonz130130-lang.github.io/plan-alfa/">facugonz130130-lang.github.io/plan-alfa</a>.</p>
+
+<h2>2. What the application does</h2>
+<p>Plan Alfa lets you upload videos with their title, description and hashtags, and publish them on YouTube, Instagram, Facebook and TikTok accounts. It also lets you schedule posts, view statistics for published content and for the accounts (views, likes, comments, followers and similar), build reports from those statistics and prepare videos (cuts, subtitles and editing) before publishing them.</p>
+<p>It is used with two kinds of accounts:</p>
+<ul>
+<li><strong>The owner's accounts</strong>, to publish the owner's own content.</li>
+<li><strong>The accounts of clients</strong> who hire the social media management service. In that case, the client owns their accounts and their content, and authorizes the connection (for example, by adding the owner as an administrator of their page or by signing in once to grant permission). Only what is agreed with the client is published.</li>
+</ul>
+<p>The application is <strong>not open to the public</strong>. Only the owner and the people to whom the owner gives a username and password («authorized users») can access it, and they must sign a confidentiality agreement before using it. The only public parts are the plans and pricing page and this policy.</p>
+
+<h2>3. What data we process</h2>
+<h3>a) From connected social media accounts (the owner's or clients')</h3>
+<ul>
+<li><strong>Access credentials (tokens)</strong> that each platform issues when the connection is authorized. They are stored encrypted. We do not store the passwords of those accounts.</li>
+<li>Public identifiers and names of the accounts (for example, the name of the channel, page or profile).</li>
+<li>The identifiers of each post made from the application and its <strong>statistics</strong> (views, likes, comments, shares or total interactions, depending on what each platform provides).</li>
+<li><strong>Account statistics</strong>: number of followers or subscribers and aggregated daily figures (views, reach, interactions, new followers), as provided by each platform, plus a daily snapshot of the totals to track their evolution.</li>
+<li>We do not store the text of comments or data about the people who interact with the posts. Statistics are total figures, not data about people.</li>
+</ul>
+<h3>b) Content</h3>
+<ul>
+<li>The videos, titles, descriptions, hashtags, signatures and scheduling dates uploaded for publishing.</li>
+<li>For video editing: the audio transcription, which is done on the owner's computer with a speech recognition program (Whisper), without sending the audio to another service. Some editing features use the AI assistant Claude, by Anthropic, which receives the text transcription and, when needed, images from the video, only to decide the cuts and the editing (see section 6).</li>
+<li>Fonts, subtitle styles and reference folders that are uploaded or saved.</li>
+</ul>
+<h3>c) Reports</h3>
+<ul>
+<li>The <strong>statistics reports</strong> (PDF, in Spanish and English) built for each account or client, with their figures, charts and videos for the period, and the date on which the client started the service.</li>
+<li><strong>Client contact details</strong>: the email address where the client receives their reports and the language they chose (Spanish or English). If the client links their Telegram, the ID and name of their chat.</li>
+</ul>
+<h3>d) From authorized users</h3>
+<ul>
+<li>Name, username, role and date of last login.</li>
+<li>The password, stored <strong>only as an encrypted hash</strong> (scrypt with its own salt): nobody, not even the owner, can read it.</li>
+<li>The <strong>signed confidentiality agreement</strong> that each user uploads (scan or photos), which may contain their name, identity document, address and signature, together with the date it was sent and approved or rejected.</li>
+<li>An <strong>access log</strong>: each login, logout, wrong password or inactivity sign-out, with the date, the IP address and the type of device and browser (for example, «Chrome on Windows»). The IP is not used to determine location.</li>
+<li>An <strong>activity log</strong>: which actions were taken in the application (for example, posts, errors, connections, user additions and removals), with the date and, where applicable, who performed them.</li>
+</ul>
+<h3>e) Technical data</h3>
+<ul>
+<li>The cookies described in section 9.</li>
+<li>Some display preferences (for example, the last page opened or the chosen language) are stored in each person's own browser and are not sent to anyone.</li>
+<li>The public plans page does not ask for personal data. If someone taps «Get this plan» or «Negotiate with the owner», WhatsApp opens with a message containing the chosen plan; the person sends that message themselves, if they want to, and it is governed by WhatsApp's terms.</li>
+</ul>
+
+<h2>4. What we use the data for</h2>
+<ul>
+<li>Publishing content on the corresponding accounts and showing the status of each post.</li>
+<li>Showing statistics and building the reports delivered to each client.</li>
+<li>Notifying the owner, via Telegram, of successful or failed posts, reminders and permissions about to expire.</li>
+<li>Sending each client their reports by email and, if they link their Telegram, updates about their account (published posts, TikTok drafts ready, a daily summary and their reports) and answers to their questions. Clients only receive and check data about their own account, and they cannot publish or change anything from Telegram.</li>
+<li>Controlling who accesses the application, detecting logins from new devices, protecting the connected accounts and keeping a record of the actions taken.</li>
+<li>Managing the confidentiality agreements of authorized users.</li>
+</ul>
+<p>We do not sell data, we do not use it for advertising, we do not build profiles of people and we do not share it with third parties for other purposes. One client's data is not shown to other clients.</p>
+<p>Data from connected accounts is processed because the owner of each account (the owner of the application or the client) authorizes the connection and, for clients, to provide the contracted service. Data from authorized users is processed to fulfil their relationship with the owner and with their consent, which they give when accepting access and signing the confidentiality agreement.</p>
+
+<h2>5. Who can see the data</h2>
+<ul>
+<li><strong>The owner</strong>, as controller.</li>
+<li><strong>Authorized users</strong> see and use the application's features (including the connected accounts, their statistics and reports), but do not see tokens, passwords or other people's signed agreements. They are bound by confidentiality.</li>
+<li><strong>Each client</strong> receives the reports and information about their own accounts.</li>
+<li>Signed confidentiality agreements can only be seen by the owner, the administrators the owner designates and the person who uploaded them.</li>
+</ul>
+
+<h2>6. Third-party services</h2>
+<p>The application connects only to the official interfaces (APIs) of these platforms, which process data according to their own policies:</p>
+<ul>
+<li><strong>Google / YouTube</strong> (YouTube Data API and YouTube Analytics API). This application uses YouTube API Services. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's privacy policy is available at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</li>
+<li><strong>Meta</strong> (Instagram and Facebook): <a href="https://www.facebook.com/privacy/policy">Meta privacy policy</a>.</li>
+<li><strong>TikTok</strong>: <a href="https://www.tiktok.com/legal/privacy-policy">TikTok privacy policy</a>.</li>
+</ul>
+<p>Plan Alfa's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<p>The following providers are also used:</p>
+<ul>
+<li><strong>Hetzner Online GmbH</strong>: the server where the application runs and the data is stored, located in Helsinki (Finland, European Union).</li>
+<li><strong>Google (Gmail)</strong>: emails with reports are sent from a Gmail account belonging to the owner. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</li>
+<li><strong>Telegram</strong>: notifications to the owner (post titles, account name, time and errors) and PDF reports are sent to the owner's Telegram chat. Clients who link their Telegram only receive the notifications and reports about their own account. <a href="https://telegram.org/privacy">Telegram privacy policy</a>.</li>
+<li><strong>Anthropic</strong> (Claude assistant): only in the video editing features that use it, it receives the transcription and, when needed, images from the video. <a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a>.</li>
+<li><strong>Let's Encrypt</strong> and <strong>DuckDNS</strong>: the security certificate (https) and the name of the server's address. They do not receive application data.</li>
+<li><strong>GitHub Pages</strong>: hosts a copy of this policy and the TikTok return page. It does not receive application data.</li>
+<li><strong>Hugging Face</strong>: where the speech recognition program downloads its model the first time. No application data is sent in that download.</li>
+</ul>
+<p><strong>International transfer:</strong> the data is stored on a server in the European Union, which has a level of data protection recognized as adequate by Uruguay. In addition, since the platforms and some providers operate outside Uruguay, the content and the data needed to publish, to send notifications or to edit are sent to their servers (mainly in the United States). This happens because the account owner requests it when connecting the account and publishing, or to provide the contracted service.</p>
+
+<h2>7. Where data is stored and how it is protected</h2>
+<p>The application runs on a dedicated server rented from Hetzner, in Helsinki (Finland), with a secure connection (HTTPS). Some video editing tasks are done on the owner's computer.</p>
+<ul>
+<li>Tokens are stored encrypted and are never shown on screen or in logs.</li>
+<li>User passwords are stored as an encrypted hash (scrypt).</li>
+<li>The server has a firewall, automatic security updates and administrative access only with a cryptographic key.</li>
+<li>The session uses a signed cookie that the browser does not let other scripts on the page read. After 5 failed attempts, that user's login is locked for 15 minutes, and the owner is notified when someone signs in from a new device.</li>
+<li>Blocking a user or changing their password immediately closes their open sessions. Accounts with the «user» role are signed out automatically after a period of inactivity.</li>
+<li>A daily backup of the database is made on the server, and the owner's computer downloads a copy every few hours (tokens remain encrypted in those copies).</li>
+</ul>
+<p>We apply reasonable measures to protect the data, although no system is completely infallible. If a security incident affecting personal data occurs, we will notify the affected people and, where appropriate, the supervisory authority.</p>
+
+<h2>8. How long we keep the data</h2>
+<table>
+<tr><th>Data</th><th>Period</th></tr>
+<tr><td>Tokens of connected accounts</td><td>While the account is connected. They are deleted when it is disconnected.</td></tr>
+<tr><td>Videos uploaded for publishing</td><td>Until the post is finished; if it fails, up to 24 hours (so it can be retried). Scheduled videos, until their date.</td></tr>
+<tr><td>Videos received on the server to be published later</td><td>30 days, or earlier if deleted.</td></tr>
+<tr><td>Videos prepared with video editing</td><td>They stay in the folder on the computer chosen by the user; the application does not copy them anywhere else.</td></tr>
+<tr><td>Identifiers and statistics of posts and accounts</td><td>While the service is provided and up to 12 months after it ends, in order to build reports; they can be deleted earlier on request.</td></tr>
+<tr><td>Statistics reports</td><td>Until they are deleted, or at the client's request.</td></tr>
+<tr><td>Client email and linked Telegram chat</td><td>While the service is provided. The chat is deleted when it is unlinked, and both are deleted when the service ends or at the client's request.</td></tr>
+<tr><td>Access log and activity log</td><td>12 months.</td></tr>
+<tr><td>Authorized user accounts</td><td>Until the owner removes access.</td></tr>
+<tr><td>Signed confidentiality agreements</td><td>While access lasts and up to 5 years afterwards, which is the term of the confidentiality obligations, in order to prove them if necessary.</td></tr>
+<tr><td>Backups</td><td>On the server, the last 14 (one per day); on the owner's computer, the last 30.</td></tr>
+</table>
+
+<h2>9. Cookies</h2>
+<p>The application only uses cookies that are necessary for it to work and for security:</p>
+<ul>
+<li><strong>Session cookie</strong>: keeps you signed in (it lasts up to 30 days or until you sign out).</li>
+<li><strong>Device cookie</strong>: a random, signed number that lasts 2 years and is used to notify the owner when an account signs in from a new browser.</li>
+<li><strong>Temporary cookies</strong> lasting a few minutes while a social network is being connected.</li>
+</ul>
+<p>We do not use advertising or tracking cookies, or third-party analytics tools. The public plans page does not use cookies.</p>
+
+<h2>10. How to revoke access and delete your data</h2>
+<p>You can disconnect an account at any time by asking us, from the application (Accounts), or by revoking access directly from the platform:</p>
+<ul>
+<li><strong>Google / YouTube:</strong> in <a href="https://myaccount.google.com/permissions">your Google Account settings</a>, «Third-party apps &amp; services» section.</li>
+<li><strong>Instagram and Facebook:</strong> in your account settings, «Business integrations» or «Apps and websites» section, or by removing the owner as an administrator of your page.</li>
+<li><strong>TikTok:</strong> in your account settings, «Security» → «Authorized apps and services».</li>
+<li><strong>Telegram:</strong> to stop receiving notifications, block the bot or ask us to unlink your chat.</li>
+</ul>
+<p><strong>Data deletion:</strong> to request that we delete the data we store about you or your account (including data received from Facebook or Instagram, statistics and reports), write to <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a> with the subject «Delete my data» and indicate the account. We will delete it within a maximum of 30 days and confirm it to you by the same means. Some data may be kept if required by law or to defend rights (for example, a signed confidentiality agreement, for the period indicated in section 8). Backups are replaced automatically within the periods in section 8.</p>
+
+<h2>11. Your rights under Uruguayan law</h2>
+<p>Under Law No. 18,331 on the Protection of Personal Data and Habeas Data Action, you have the right to <strong>know what data about you we process</strong> and to request that it be <strong>rectified, updated, completed or deleted</strong>. You can exercise these rights by writing to <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>; we will respond within the time limits set by law. If you are not satisfied, you can file a complaint with the Personal Data Regulatory and Control Unit (URCDP), at <a href="https://www.gub.uy/unidad-reguladora-control-datos-personales/">gub.uy/urcdp</a>. If you live in another country, you may also have the rights granted by the law of your country; write to us and we will handle your request.</p>
+
+<h2>12. Minors</h2>
+<p>The application and the service are not intended for people under 18 and access is not given to minors.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>We may update this policy, for example if the application adds new features or services. The date of the last update appears at the beginning. If the change is significant, authorized users will be notified within the application and clients through the usual contact channel.</p>
+
+<h1 id="terms" style="font-size:24px;margin-top:40px">Terms of use</h1>
+<p>These terms govern the use of the application by the owner and authorized users. The provision of the social media management service to each client is also governed by what is agreed with that client.</p>
+
+<h2>1. Who can use it</h2>
+<p>Plan Alfa is a private tool. Only the owner and the users authorized by the owner can use it, each with their own username and password, which are personal and non-transferable. Users with the «user» role must sign and have their confidentiality agreement approved before using it.</p>
+
+<h2>2. Permitted use</h2>
+<p>It may only be used to publish and manage content on accounts that belong to the owner or to clients who have authorized the connection, always through the official interfaces of each platform. The following is not allowed:</p>
+<ul>
+<li>sharing the username or password, or letting another person use the session;</li>
+<li>using the application or the connected accounts for personal purposes or purposes other than those indicated by the owner;</li>
+<li>publishing on a client's account anything that has not been agreed with them;</li>
+<li>copying, downloading or disclosing information from the application beyond what is authorized, including clients' information;</li>
+<li>trying to access unauthorized features, data or accounts, or circumventing security measures;</li>
+<li>automating actions on the platforms outside their official APIs or against their terms.</li>
+</ul>
+
+<h2>3. Content</h2>
+<p>Content must comply with the law and with the rules of each platform (YouTube, Instagram, Facebook and TikTok). The owner is responsible for their own content that they publish; each client is responsible for the content they provide and declares that they hold the necessary rights to it. Authorized users only publish what the owner instructs them to.</p>
+
+<h2>4. Suspension of access</h2>
+<p>The owner may block or remove any user's access at any time, especially if they breach these terms or the confidentiality agreement.</p>
+
+<h2>5. Ownership</h2>
+<p>The application, its design, its code and the information it contains belong to the owner. Each client's accounts and content remain the client's. Using the application does not give users any rights over it or over the connected accounts.</p>
+
+<h2>6. Availability</h2>
+<p>The service is provided as is, without any guarantee of continuous availability. Posts and statistics depend on the operation and limits of external platforms, which may change or fail without notice.</p>
+
+<h2>7. Limitation of liability</h2>
+<p>To the extent permitted by law, the owner is not liable for losses arising from failures, limits or changes in the connected platforms, or for restrictions or suspensions that they apply to the accounts.</p>
+
+<h2>8. Governing law</h2>
+<p>These terms are governed by the laws of the Oriental Republic of Uruguay. Any dispute shall be submitted to the competent courts of the Oriental Republic of Uruguay.</p>
+
+<h2>9. Contact</h2>
+<p>Questions: <a href="mailto:facugonz130130@gmail.com">facugonz130130@gmail.com</a>.</p>
+</div>
 </main>
+<script>
+(function(){
+  var CLAVE="godseye.idioma";
+  function detectar(){
+    var m=/[?&]lang=(es|en)\b/i.exec(location.search);if(m)return m[1].toLowerCase();
+    try{var g=localStorage.getItem(CLAVE);if(g==="es"||g==="en")return g}catch(_){}
+    if(location.hash==="#terms")return "en";
+    var ls=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"es"];
+    return /^es\b/i.test(ls[0]||"es")?"es":"en";
+  }
+  function elegir(l,guardar){
+    document.documentElement.lang=l;
+    document.querySelectorAll("[data-version]").forEach(function(d){d.hidden=d.dataset.version!==l});
+    document.querySelectorAll(".idioma-sel button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.l===l))});
+    document.title=l==="en"?"Privacy policy and terms of use · Plan Alfa":"Política de privacidad y términos de uso · Plan Alfa";
+    if(guardar)try{localStorage.setItem(CLAVE,l)}catch(_){}
+    // #terminos y #terms llevan a los términos en el idioma elegido
+    if(location.hash==="#terminos"||location.hash==="#terms"){var t=document.getElementById(l==="en"?"terms":"terminos");if(t)t.scrollIntoView()}
+  }
+  document.querySelectorAll(".idioma-sel button").forEach(function(b){b.addEventListener("click",function(){elegir(b.dataset.l,true)})});
+  elegir(detectar(),/[?&]lang=/.test(location.search));
+})();
+</script>
 </body>
 </html>
